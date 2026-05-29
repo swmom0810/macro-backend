@@ -1,6 +1,6 @@
 Flask
 Flask-Cors
 numpy
-tensorflow-cpu==2.15.0
+tensorflow
 gunicorn
 yfinance
