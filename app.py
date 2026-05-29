@@ -12,7 +12,7 @@ CORS(app)
 
 print("🧠 [SYSTEM] 저장된 AI 모델을 불러오는 중입니다...")
 try:
-    model = load_model('lstm_stock_model.h5')
+    model = load_model('lstm_stock_model.keras')
     print("✅ [SYSTEM] AI 모델 로딩 완료! 출격 준비 끝!")
 except Exception as e:
     print("❌ [SYSTEM] 모델 로딩 실패:", e)

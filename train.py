@@ -55,5 +55,5 @@ model.fit(X, y, epochs=20, batch_size=8, verbose=1)
 
 print("💾 [4/4] 학습 완료! 똑똑해진 AI 뇌를 파일로 저장합니다...")
 # 5. 학습 완료된 모델(뇌)을 파일로 저장
-model.save('lstm_stock_model.h5')
+model.save('lstm_stock_model.keras')
 print("✅ 대성공! 'lstm_stock_model.h5' 파일이 폴더에 생성되었습니다.")
